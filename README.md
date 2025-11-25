@@ -31,11 +31,11 @@
 
 -> Files in This Repository
 
+Files in This Repository
 • superstore.ipynb — Main analysis notebook
-
 • sample_superstore.csv — Sample of the dataset used for reference
+• README.md — Documentation and project description
 
-README.md — Documentation and project description
 
 -> Dataset Source
 
@@ -66,3 +66,9 @@ README.md — Documentation and project description
 • Reevaluate pricing strategies in low-performing sub-categories
 
 • Improve forecasting for seasonal demand patterns
+
+-> How to run :
+1. Ensure `superstore.ipynb` and `sample_superstore.csv` are in the same folder.
+2. Open `superstore.ipynb` in Jupyter Notebook.
+3. Run the cell that loads the CSV, e.g. `df = pd.read_csv("sample_superstore.csv")`.
+
