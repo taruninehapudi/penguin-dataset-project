@@ -5,7 +5,7 @@ Project Overview
 
 This project analyzes the Superstore dataset to uncover insights about sales, profitability, discount impact, and customer behavior. The goal is to generate data-driven business recommendations using exploratory data analysis (EDA) and visualization.
 
-Objectives
+Objectives:
 
 Analyze sales and profit distribution
 
@@ -17,7 +17,7 @@ Identify high-value customer segments
 
 Provide actionable business recommendations
 
-Tools Used
+Tools Used:
 
 Python
 
@@ -31,7 +31,7 @@ Seaborn
 
 Jupyter Notebook
 
-Files in This Folder
+Files in This Folder:
 
 superstore.ipynb — Main analysis notebook
 
@@ -39,13 +39,13 @@ sample_superstore.csv — Small sample of the dataset
 
 README.md — Documentation file
 
-Dataset Source
+Dataset Source:
 
 The original dataset is large and is not uploaded to this repository.
 You can download it from Kaggle at the link below:
 https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 
-Key Insights
+Key Insights:
 
 High discounts significantly reduce profit margins in certain categories
 
@@ -55,7 +55,7 @@ The Consumer segment accounts for the highest number of orders
 
 A small percentage of products contribute to the majority of revenue
 
-Business Recommendations
+Business Recommendations:
 
 Reduce excessive discounting, especially in low-profit categories
 
